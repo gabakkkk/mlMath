@@ -1,0 +1,7 @@
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\bin\Debug\mlmath.exe.config
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\bin\Debug\mlmath.exe
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\bin\Debug\mlmath.pdb
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\obj\Debug\mlmath.csprojAssemblyReference.cache
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\obj\Debug\mlmath.csproj.CoreCompileInputs.cache
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\obj\Debug\mlmath.exe
+C:\Users\Baran Arda\source\repos\mlmath\mlmath\obj\Debug\mlmath.pdb
